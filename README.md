@@ -2,7 +2,7 @@
 
 Deploy the classic **2048 game** using **AWS EKS (Fargate)** with **Ingress** and **AWS Load Balancer Controller**.
 
-![image](https://github.com/krunalbhandekar/2048-game-aws-kubernetes-ingress/blob/main/assets/2048_live.png)
+![image](https://github.com/youngbuddah/2048-game-aws-kubernetes-ingress/blob/main/assets/2048_live.png)
 
 ---
 
@@ -165,6 +165,10 @@ eksctl create iamserviceaccount \
 ---
 
 ## 📦 Step 8: Install AWS Load Balancer Controller (via Helm)
+
+**Install Helm Repo**
+
+sudo snap install helm --classic
 
 **Add Helm Repo**
 
@@ -350,6 +354,6 @@ kubectl config delete-context <cluster-name>
 
 ### 👨‍💻 Author
 
-Maintained by **[Krunal Bhandekar](https://www.linkedin.com/in/krunal-bhandekar/)**
+Maintained by **[Abhay Bendekar](https://www.linkedin.com/in/abhay-bendekar-75474b372/)**
 
 ---
